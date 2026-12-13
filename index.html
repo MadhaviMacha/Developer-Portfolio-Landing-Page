@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="description" content="Macha Madhavi is a full-stack and frontend developer building fast, user-centric web applications from database to pixel.">
+    <title>Macha Madhavi — Full-Stack &amp; Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner container">
+        <a class="brand" href="#about" aria-label="Madhavi.dev home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span> Madhavi<span class="brand-dot">.</span>dev</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a class="button button-small button-outline nav-cta" href="#contact">Let’s Talk <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section container" id="about" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="availability"><span class="pulse-dot" aria-hidden="true"></span> Open to Full-Stack &amp; Frontend Roles <span class="availability-location">· Hyderabad / Remote</span></p>
+          <p class="eyebrow">HELLO, I’M MACHA MADHAVI</p>
+          <h1 id="hero-title">Building fast, user-centric web applications <span class="gradient-text">from database to pixel.</span></h1>
+          <p class="hero-description">MCA graduate with a <strong>9.5 CGPA</strong> and a love for turning thoughtful ideas into useful products. I work across Java, Spring Boot, Python, Django, and React—bringing reliable backend engineering together with polished, responsive UI.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore Projects <span aria-hidden="true">↓</span></a>
+            <button class="button button-quiet" id="copy-email" type="button">Copy Email <span aria-hidden="true">⧉</span></button>
+          </div>
+          <div class="social-links" aria-label="Social links">
+            <!-- Replace these profile URLs with your personal accounts. -->
+            <a href="https://github.com/macha-madhavi" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/macha-madhavi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="mailto:macha.madhavi@example.com" aria-label="Email Macha Madhavi">Email <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Developer profile card">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="profile-card">
+            <div class="card-window-bar"><span></span><span></span><span></span><span class="window-label">madhavi.dev — profile</span></div>
+            <div class="code-preview" aria-hidden="true">
+              <p><span class="code-purple">const</span> <span class="code-cyan">developer</span> = {</p>
+              <p class="code-indent"><span class="code-green">name</span>: <span class="code-orange">"Macha Madhavi"</span>,</p>
+              <p class="code-indent"><span class="code-green">focus</span>: <span class="code-orange">"Full-Stack &amp; UI"</span>,</p>
+              <p class="code-indent"><span class="code-green">builds</span>: <span class="code-orange">"with intention"</span></p>
+              <p>};<span class="cursor" aria-hidden="true"></span></p>
+            </div>
+            <div class="profile-divider"></div>
+            <div class="profile-stat">
+              <span class="stat-icon" aria-hidden="true">✦</span>
+              <span><strong>9.5 CGPA</strong><small>Curiosity, quantified</small></span>
+            </div>
+            <div class="profile-stat">
+              <span class="stat-icon stat-icon-violet" aria-hidden="true">⌘</span>
+              <span><strong>Full-Stack &amp; UI</strong><small>From API to interaction</small></span>
+            </div>
+            <p class="stack-line"><span>JAVA</span><i>·</i><span>SPRING</span><i>·</i><span>REACT</span><i>·</i><span>SQL</span></p>
+          </div>
+          <div class="floating-chip chip-top"><span class="chip-spark" aria-hidden="true">✳</span> Clean, considered code</div>
+          <div class="floating-chip chip-bottom"><span class="chip-pulse" aria-hidden="true"></span> Available for opportunities</div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">THE TOOLKIT</p><h2 id="skills-title">Skills that <span class="gradient-text">ship.</span></h2></div>
+            <p>A versatile toolkit for building dependable products and delightful interfaces.</p>
+          </div>
+          <div class="skill-tabs reveal" role="tablist" aria-label="Filter skills">
+            <button class="skill-tab is-active" type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="skill-grid" data-filter="all">All Stack <span>13</span></button>
+            <button class="skill-tab" type="button" role="tab" id="tab-frontend" aria-selected="false" aria-controls="skill-grid" data-filter="frontend" tabindex="-1">Frontend &amp; UI</button>
+            <button class="skill-tab" type="button" role="tab" id="tab-backend" aria-selected="false" aria-controls="skill-grid" data-filter="backend" tabindex="-1">Backend &amp; APIs</button>
+            <button class="skill-tab" type="button" role="tab" id="tab-tools" aria-selected="false" aria-controls="skill-grid" data-filter="tools" tabindex="-1">Databases &amp; Tools</button>
+          </div>
+          <div class="skill-grid" id="skill-grid" role="tabpanel" aria-labelledby="tab-all">
+            <article class="skill-card reveal" data-category="frontend"><div class="skill-card-top"><span class="skill-icon">01</span><span class="skill-category">FRONTEND</span></div><h3>HTML5 &amp; CSS3</h3><p>Semantic structure, modern layouts, and accessible styling.</p><div class="skill-level"><span>Confident</span><span>88%</span></div><div class="level-track" role="progressbar" aria-label="HTML5 and CSS3 proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"><span style="--level:88%"></span></div></article>
+            <article class="skill-card reveal" data-category="frontend"><div class="skill-card-top"><span class="skill-icon">02</span><span class="skill-category">FRONTEND</span></div><h3>JavaScript (ES6+)</h3><p>Interactive experiences with clean, modern JavaScript.</p><div class="skill-level"><span>Confident</span><span>82%</span></div><div class="level-track" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"><span style="--level:82%"></span></div></article>
+            <article class="skill-card reveal" data-category="frontend"><div class="skill-card-top"><span class="skill-icon">03</span><span class="skill-category">FRONTEND</span></div><h3>React 18</h3><p>Composable interfaces with reusable component patterns.</p><div class="skill-level"><span>Working knowledge</span><span>76%</span></div><div class="level-track" role="progressbar" aria-label="React proficiency" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100"><span style="--level:76%"></span></div></article>
+            <article class="skill-card reveal" data-category="frontend"><div class="skill-card-top"><span class="skill-icon">04</span><span class="skill-category">FRONTEND</span></div><h3>Tailwind &amp; Bootstrap 5</h3><p>Rapid, consistent UI development with utility and component systems.</p><div class="skill-level"><span>Confident</span><span>84%</span></div><div class="level-track" role="progressbar" aria-label="Tailwind and Bootstrap proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100"><span style="--level:84%"></span></div></article>
+            <article class="skill-card reveal" data-category="frontend"><div class="skill-card-top"><span class="skill-icon">05</span><span class="skill-category">FRONTEND</span></div><h3>Responsive UI &amp; Motion</h3><p>Fluid layouts, purposeful animations, and mobile-first thinking.</p><div class="skill-level"><span>Confident</span><span>90%</span></div><div class="level-track" role="progressbar" aria-label="Responsive UI and animation proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><span style="--level:90%"></span></div></article>
+            <article class="skill-card reveal" data-category="backend"><div class="skill-card-top"><span class="skill-icon">06</span><span class="skill-category">BACKEND</span></div><h3>Core Java</h3><p>Object-oriented foundations and structured application logic.</p><div class="skill-level"><span>Confident</span><span>86%</span></div><div class="level-track" role="progressbar" aria-label="Core Java proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"><span style="--level:86%"></span></div></article>
+            <article class="skill-card reveal" data-category="backend"><div class="skill-card-top"><span class="skill-icon">07</span><span class="skill-category">BACKEND</span></div><h3>Spring Boot</h3><p>Building maintainable Java services and application APIs.</p><div class="skill-level"><span>Working knowledge</span><span>78%</span></div><div class="level-track" role="progressbar" aria-label="Spring Boot proficiency" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"><span style="--level:78%"></span></div></article>
+            <article class="skill-card reveal" data-category="backend"><div class="skill-card-top"><span class="skill-icon">08</span><span class="skill-category">BACKEND</span></div><h3>Python &amp; Django</h3><p>Practical server-side development and data-backed web apps.</p><div class="skill-level"><span>Working knowledge</span><span>78%</span></div><div class="level-track" role="progressbar" aria-label="Python and Django proficiency" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"><span style="--level:78%"></span></div></article>
+            <article class="skill-card reveal" data-category="backend"><div class="skill-card-top"><span class="skill-icon">09</span><span class="skill-category">BACKEND</span></div><h3>RESTful APIs</h3><p>Thoughtful resource design and clear client-server communication.</p><div class="skill-level"><span>Working knowledge</span><span>80%</span></div><div class="level-track" role="progressbar" aria-label="REST API proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><span style="--level:80%"></span></div></article>
+            <article class="skill-card reveal" data-category="tools"><div class="skill-card-top"><span class="skill-icon">10</span><span class="skill-category">DATA</span></div><h3>MySQL &amp; MariaDB</h3><p>Relational data modeling, queries, and database fundamentals.</p><div class="skill-level"><span>Confident</span><span>84%</span></div><div class="level-track" role="progressbar" aria-label="MySQL and MariaDB proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100"><span style="--level:84%"></span></div></article>
+            <article class="skill-card reveal" data-category="tools"><div class="skill-card-top"><span class="skill-icon">11</span><span class="skill-category">DATA</span></div><h3>PostgreSQL</h3><p>Working with robust relational storage and SQL workflows.</p><div class="skill-level"><span>Working knowledge</span><span>72%</span></div><div class="level-track" role="progressbar" aria-label="PostgreSQL proficiency" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><span style="--level:72%"></span></div></article>
+            <article class="skill-card reveal" data-category="tools"><div class="skill-card-top"><span class="skill-icon">12</span><span class="skill-category">TOOLS</span></div><h3>Git &amp; GitHub</h3><p>Version control habits for collaboration and reliable delivery.</p><div class="skill-level"><span>Confident</span><span>86%</span></div><div class="level-track" role="progressbar" aria-label="Git and GitHub proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"><span style="--level:86%"></span></div></article>
+            <article class="skill-card reveal" data-category="tools"><div class="skill-card-top"><span class="skill-icon">13</span><span class="skill-category">TOOLS</span></div><h3>VS Code &amp; Google Stitch</h3><p>Efficient development and design exploration workflows.</p><div class="skill-level"><span>Confident</span><span>82%</span></div><div class="level-track" role="progressbar" aria-label="VS Code and Google Stitch proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"><span style="--level:82%"></span></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section container" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">SELECTED WORK</p><h2 id="projects-title">Ideas, made <span class="gradient-text">real.</span></h2></div>
+          <p>Four projects, one goal: make useful things feel effortless.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-groupcart reveal">
+            <div class="project-art art-groupcart" aria-hidden="true"><div class="art-window"><div class="art-toolbar"><i></i><i></i><i></i></div><div class="cart-preview"><span class="art-kicker">SHARED LIST</span><strong>Weekend essentials<span class="art-caret">_</span></strong><div class="cart-item"><span class="cart-check">✓</span> Fresh produce <b>2 items</b></div><div class="cart-item"><span class="cart-check">✓</span> Pantry staples <b>4 items</b></div><div class="cart-avatars"><i>M</i><i>A</i><i>+2</i><span>4 people shopping</span></div></div></div><span class="art-label">01 / COLLABORATION</span></div>
+            <div class="project-content"><div class="project-title-line"><span class="project-number">01</span><h3>GroupCart</h3><span class="project-type">FULL-STACK</span></div><p>Group shopping gets messy when lists live in different chats. GroupCart gives people a private, shared space to coordinate lists and keep everyone in sync.</p><div class="tech-tags"><span>Java 24</span><span>Spring Boot</span><span>MySQL 8</span><span>Bootstrap 5</span></div><div class="project-links"><!-- Replace demo and repository URLs with your deployed project. --><a href="https://macha-madhavi.github.io/groupcart/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a><a href="https://github.com/macha-madhavi/groupcart" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card project-agroconnect reveal">
+            <div class="project-art art-agro" aria-hidden="true"><div class="agro-card"><span class="agro-icon">✳</span><span class="art-kicker">GROW TOGETHER</span><strong>Better seasons<br>start here.</strong><div class="agro-pills"><i>Marketplace</i><i>Farm jobs</i><i>Support</i></div><div class="agro-field"></div></div><span class="art-label">02 / AGRICULTURE</span></div>
+            <div class="project-content"><div class="project-title-line"><span class="project-number">02</span><h3>AgroConnect</h3><span class="project-type">PLATFORM</span></div><p>Finding the right market, work, and support shouldn't be fragmented. This role-based platform brings marketplace listings, farm jobs, and subsidy matching into one place.</p><div class="tech-tags"><span>Python</span><span>Django</span><span>SQL</span><span>HTML / CSS / JS</span></div><div class="project-links"><!-- Replace demo and repository URLs with your deployed project. --><a href="https://macha-madhavi.github.io/agroconnect/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a><a href="https://github.com/macha-madhavi/agroconnect" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card project-bloomcart reveal">
+            <div class="project-art art-bloom" aria-hidden="true"><div class="bloom-window"><span class="bloom-brand">bloom<span>cart</span></span><div class="bloom-flower">✿</div><div class="bloom-product"><span>THE LITTLE JOYS COLLECTION</span><strong>A little bloom<br>goes a long way.</strong><i>Shop the collection&nbsp; →</i></div><div class="bloom-side">FLOWERS, WITH FEELING</div></div><span class="art-label">03 / E-COMMERCE</span></div>
+            <div class="project-content"><div class="project-title-line"><span class="project-number">03</span><h3>BloomCart</h3><span class="project-type">STOREFRONT</span></div><p>A floral and gift storefront that feels as thoughtful as the bouquets it sells. Responsive product discovery and persistent cart state make browsing feel effortless.</p><div class="tech-tags"><span>HTML5</span><span>CSS Grid</span><span>JavaScript</span></div><div class="project-links"><!-- Replace demo and repository URLs with your deployed project. --><a href="https://macha-madhavi.github.io/bloomcart/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a><a href="https://github.com/macha-madhavi/bloomcart" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card project-ember reveal">
+            <div class="project-art art-ember" aria-hidden="true"><div class="ember-window"><span class="ember-brand">EMBER <i>&amp;</i> MISO</span><span class="ember-menu">MENU &nbsp;·&nbsp; STORY &nbsp;·&nbsp; RESERVE</span><div class="ember-dish"><span>FIRE-KISSED. SOUL-WARMING.</span><strong>A little heat.<br>A lot of heart.</strong><i>DISCOVER THE MENU &nbsp; ↗</i></div><div class="ember-orb"></div></div><span class="art-label">04 / HOSPITALITY</span></div>
+            <div class="project-content"><div class="project-title-line"><span class="project-number">04</span><h3>EMBER &amp; MISO</h3><span class="project-type">EXPERIENCE</span></div><p>A restaurant landing page that brings the atmosphere to the screen, with filterable menu categories and a frictionless table-booking flow.</p><div class="tech-tags"><span>HTML5</span><span>CSS3 Animations</span><span>JavaScript</span></div><div class="project-links"><!-- Replace demo and repository URLs with your deployed project. --><a href="https://macha-madhavi.github.io/ember-and-miso/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a><a href="https://github.com/macha-madhavi/ember-and-miso" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div class="contact-copy reveal"><p class="eyebrow">LET’S BUILD SOMETHING GOOD</p><h2 id="contact-title">Have a good one<br>in <span class="gradient-text">mind?</span></h2><p>I’m open to full-stack and frontend roles, collaborations, and conversations about thoughtful web experiences.</p><a class="contact-email" href="mailto:macha.madhavi@example.com">macha.madhavi@example.com <span aria-hidden="true">↗</span></a><div class="contact-socials"><!-- Replace these profile URLs with your personal accounts. --><a href="https://github.com/macha-madhavi" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/macha-madhavi/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-heading"><span class="form-kicker">A QUICK HELLO</span><span class="form-step">01 — 03</span></div>
+            <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="How should I call you?" required maxlength="100">
+            <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required maxlength="254">
+            <label for="message">A little about it</label><textarea id="message" name="message" rows="4" placeholder="Tell me what you're thinking..." required maxlength="2000"></textarea>
+            <button class="button button-primary form-submit" type="submit">Send a hello <span aria-hidden="true">↗</span></button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            <p class="form-note">This demo form validates locally; it does not send or store your message. Email works anytime.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"><a class="brand footer-brand" href="#about"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span> Madhavi<span class="brand-dot">.</span>dev</a><p>Designed with intention. Built with <span aria-label="love">♥</span> and a little caffeine.</p><a class="back-top" href="#about">Back to top ↑</a><span class="copyright">© <span id="current-year">2026</span> Macha Madhavi</span></div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
